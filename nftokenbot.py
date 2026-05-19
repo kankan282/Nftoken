@@ -19,7 +19,7 @@ from telegram import Update
 from telegram.ext import Application, CommandHandler, MessageHandler, filters, ContextTypes
 
 # Configuration
-TOKEN = "bottkn"
+TOKEN = "8639393626:AAFkZ5pFtssVBugD3OoZE5jfbmy3wwr6TBA"
 MAX_FILE_SIZE = 20 * 1024 * 1024  # 10MB limit
 
 # Logging setup
